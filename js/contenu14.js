@@ -54,7 +54,7 @@ ${T("Les médailles", ["Score", "Récompense"], [["36 à 40", "médaille d'or"],
       { t: "lecon", titre: "Pourquoi la passer ? Et où s'informer ?",
         texte: `<ul><li>Un <strong>diplôme européen</strong> à joindre à un dossier (Parcoursup, mobilité, candidature).</li><li>La preuve que tes années de latin correspondent à un niveau reconnu au-delà du lycée.</li><li>Un défi commun : des élèves de toute l'Europe planchent sur le même texte que toi.</li></ul>
 <h3>Comment se préparer sur ce site</h3>
-<ol><li>Choisis ton niveau : ${lien("c63", "Vestibulum")} ou ${lien("c68", "Ianua")}.</li><li>Suis le <strong>programme de révisions</strong> : chaque attendu renvoie au chapitre du site qui le traite.</li><li>Entraîne-toi sur les <strong>sujets des années précédentes</strong>, puis sur les <strong>sujets d'entraînement</strong>, en 45 minutes.</li></ol>
+<ol><li>Apprends le cours dans le ${lien("c84", "livret Ad astra")} : la langue et la civilisation, niveau 1 puis niveau 2, avec exercices et corrigé.</li><li>Choisis ton niveau : ${lien("c63", "Vestibulum")} ou ${lien("c68", "Ianua")}.</li><li>Suis le <strong>programme de révisions</strong> : chaque attendu renvoie au chapitre du site qui le traite.</li><li>Entraîne-toi sur les <strong>sujets des années précédentes</strong>, puis sur les <strong>sujets d'entraînement</strong>, en 45 minutes.</li></ol>
 <h3>Pour en savoir plus</h3>
 <ul><li><a href="${EURO}" target="_blank" rel="noopener">Euroclassica : la page du certificat ECCL (ELEX et EGEX)</a></li>
 <li><a href="https://www.euroclassica.eu/portale/euroclassica.html" target="_blank" rel="noopener">Euroclassica : le site de la fédération</a></li>
