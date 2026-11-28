@@ -12,6 +12,7 @@ var PARTIE3 = [{
   chapitres: [
   {
     id: "c9", num: 9, titre: "La troisième déclinaison", resume: "La plus variée : parisyllabiques, imparisyllabiques et neutres",
+    revision: "https://claude.ai/artifact/KQgUiJMpRY2SzQuJ88n7aY",
     etapes: [
       { t: "lecon", titre: "Reconnaître un nom de la troisième déclinaison",
         texte: `<p>La troisième déclinaison est la plus variée : elle regroupe des noms masculins, féminins et neutres, avec des nominatifs très divers. Un seul repère, mais il est sûr : le <strong>génitif singulier en <i class="la">-is</i></strong>.</p>
