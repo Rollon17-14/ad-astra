@@ -21,6 +21,8 @@ Aucun serveur, aucun compte : la progression est enregistrée dans le navigateur
 - `js/lexique.js` : le lexique.
 - `js/app.js` : le moteur (navigation, exercices, profil, espace professeur).
 
+Un chapitre peut recevoir un champ `revision: "<lien>"` : un bouton « Réviser en ligne » vers la page de révision du cours s'affiche alors en tête du chapitre.
+
 Ajoutez les nouvelles étapes à la fin d'un chapitre : la progression est enregistrée par position.
 
 ## Suivi de classe
