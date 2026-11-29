@@ -4,6 +4,7 @@ var PARTIE2 = [{
   chapitres: [
   {
     id: "c5", num: 5, titre: "Le présent actif et passif, le verbe sum", resume: "Conjuguer les cinq modèles au présent, à l'actif et au passif, et connaître sum",
+    revision: "https://claude.ai/artifact/QfMYQR5rSARQ1x24EAGdyq",
     etapes: [
       { t: "lecon", titre: "Le présent de l'indicatif actif",
         texte: `<p>Le présent exprime une action qui se déroule au moment où l'on parle, une habitude ou une vérité générale.</p>
@@ -257,6 +258,7 @@ ${tConj("present", "actif")}${tConj("present", "passif")}` }
   },
   {
     id: "c8", num: 8, titre: "L'imparfait et le futur", resume: "Reconnaître et former ces deux temps, à l'actif et au passif",
+    revision: "https://claude.ai/artifact/ShSHwJjUdNay5NXbzaxcaf",
     etapes: [
       { t: "lecon", titre: "L'imparfait de l'indicatif",
         texte: `<p>L'imparfait exprime une action passée qui dure, qui se répète, ou une description : « je lisais ».</p>
