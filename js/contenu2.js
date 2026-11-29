@@ -188,6 +188,7 @@ ${tConj("present", "actif")}${tConj("present", "passif")}` }
   },
   {
     id: "c7", num: 7, titre: "Les adjectifs de la première classe", resume: "Décliner bonus, a, um et accorder l'adjectif avec le nom",
+    revision: "https://claude.ai/artifact/6b2R1GkE65388UFYkBktSN",
     etapes: [
       { t: "lecon", titre: "Qu'est-ce qu'un adjectif de la première classe ?",
         texte: `<p>Les adjectifs de la première classe ne demandent aucune terminaison nouvelle : ils empruntent celles des deux premières déclinaisons.</p>
