@@ -75,6 +75,7 @@ var PARTIE1 = [{
   },
   {
     id: "c2", num: 2, titre: "La première déclinaison", resume: "Reconnaître la déclinaison d'un nom et décliner sur le modèle de rosa",
+    revision: "https://claude.ai/artifact/FxiSqLuZpNj2HtB1mxtbNf",
     etapes: [
       { t: "lecon", titre: "Identifier la déclinaison d'un nom",
         texte: `<p>Il existe <strong>cinq déclinaisons</strong>. Pour savoir à laquelle appartient un nom, on regarde comment le dictionnaire le présente. Un nom latin est toujours donné avec trois informations :</p>
