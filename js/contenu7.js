@@ -19,6 +19,7 @@ PARTIE3[0].sous = "La troisième déclinaison et ses adjectifs, la relative, les
 /* ---------- Les pronoms ---------- */
 insererApres("c8", {
   id: "c22", titre: "Les pronoms", resume: "is, hic, ille, iste, les pronoms personnels et les possessifs",
+    revision: "https://claude.ai/artifact/RjThjKVf7vpmouqzb54z4j",
   etapes: [
     { t: "lecon", titre: "Le pronom de rappel : is, ea, id",
       texte: `<p><i class="la">is, ea, id</i> est le pronom le plus fréquent du latin. Il <strong>rappelle</strong> quelqu'un ou quelque chose dont on vient de parler : « il, elle, le, la, lui, celui-ci ». Employé avec un nom, il est adjectif : <i class="la">is vir</i>, « cet homme ».</p>
