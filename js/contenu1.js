@@ -224,6 +224,7 @@ ${tDecl("dominus")}${tDecl("templum")}` }
   },
   {
     id: "c4", num: 4, titre: "La conjugaison latine : notions de base", resume: "Les temps primitifs et les cinq conjugaisons",
+    revision: "https://claude.ai/artifact/Suubeb8xsZwK7ZgFWCPnuE",
     etapes: [
       { t: "lecon", titre: "Un verbe, des désinences",
         texte: `<p>En français, le verbe change de forme selon la personne, le nombre, le temps et le mode : je chant<b>e</b>, tu chant<b>es</b>, nous chant<b>ons</b>…</p>
