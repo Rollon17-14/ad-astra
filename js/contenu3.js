@@ -95,6 +95,7 @@ ${tDecl("consul")}${tDecl("civis")}${tDecl("corpus")}${tDecl("mare")}` }
   },
   {
     id: "c10", num: 10, titre: "La proposition relative", resume: "Le pronom qui, quae, quod : accord avec l'antécédent, cas selon la fonction",
+    revision: "https://claude.ai/artifact/KyBmBASLpDWxX9h5bRhuDY",
     etapes: [
       { t: "lecon", titre: "Qu'est-ce qu'une proposition relative ?",
         texte: `<p>En français, la proposition subordonnée relative est introduite par un <strong>pronom relatif</strong> (qui, que, dont, où, lequel…). Elle apporte une précision sur un mot de la principale, son <strong>antécédent</strong>.</p>
