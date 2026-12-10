@@ -4,6 +4,7 @@ var PARTIE4 = [{
   chapitres: [
   {
     id: "c13", num: 13, titre: "Les participes et l'ablatif absolu", resume: "Trois participes, et une tournure très latine pour exprimer une circonstance",
+    revision: "https://claude.ai/artifact/JT7T3m2r8oCLB64iuya3LX",
     etapes: [
       { t: "lecon", titre: "Le participe, entre verbe et adjectif",
         texte: `<p>Le participe « participe » de deux natures. Comme un <strong>verbe</strong>, il exprime une action et peut avoir des compléments. Comme un <strong>adjectif</strong>, il s'accorde en genre, en nombre et en cas avec un nom.</p>
