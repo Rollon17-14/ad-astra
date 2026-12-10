@@ -20,6 +20,7 @@ var PARTIE1 = [{
   chapitres: [
   {
     id: "c1", num: 1, titre: "La langue latine : histoire et héritage", resume: "D'où vient le latin et où on le retrouve aujourd'hui",
+    revision: "https://claude.ai/artifact/Eo2K8aaj95SxUirQ8DcGnf",
     facultatif: true, notePasser: "Ce chapitre d'introduction est facultatif : la langue elle-même commence au chapitre suivant, avec les cas.",
     etapes: [
       { t: "lecon", titre: "Un peu d'histoire",
