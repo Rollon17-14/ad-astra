@@ -165,6 +165,7 @@ ${tDecl("consul")}${tDecl("civis")}${tDecl("corpus")}${tDecl("mare")}` }
   },
   {
     id: "c11", num: 11, titre: "Les temps du parfait à l'actif", resume: "Parfait, plus-que-parfait et futur antérieur, sur les traces d'Hannibal",
+    revision: "https://claude.ai/artifact/QUNEzLT1jcZdwEsr5FcmXM",
     etapes: [
       { t: "lecon", titre: "Le radical du parfait",
         texte: `<p>Le parfait, le plus-que-parfait et le futur antérieur forment le système du <strong>perfectum</strong>. Tous trois se construisent sur le <strong>radical du parfait</strong>.</p>
