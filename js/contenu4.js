@@ -137,6 +137,7 @@ var PARTIE4 = [{
   },
   {
     id: "c14", num: 14, titre: "La proposition infinitive", resume: "Dire, savoir, penser que… : un sujet à l'accusatif, un verbe à l'infinitif",
+    revision: "https://claude.ai/artifact/AeAPGkJoF9zy2E2nML7St2",
     etapes: [
       { t: "lecon", titre: "Une subordonnée sans mot de liaison",
         texte: `<p>En français, après un verbe comme « dire », « savoir » ou « penser », on emploie « que » : « Je dis <strong>que</strong> la vie est courte. »</p>
