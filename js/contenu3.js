@@ -265,6 +265,7 @@ ${tConj("futant")}
   },
   {
     id: "c12", num: 12, titre: "Les déclinaisons 4 et 5", resume: "Manus, cornu et res : les deux dernières déclinaisons, puis la révision des cinq",
+    revision: "https://claude.ai/artifact/9Ujasoh2J1VHWsXYxwFbXM",
     etapes: [
       { t: "lecon", titre: "La quatrième déclinaison",
         texte: `<p>Moins fréquente que les trois premières, la quatrième déclinaison se reconnaît à son <strong>génitif singulier en <i class="la">-us</i></strong>. Le nominatif est en <i class="la">-us</i> (masculins et féminins) ou en <i class="la">-u</i> (neutres).</p>
