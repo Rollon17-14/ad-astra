@@ -129,6 +129,8 @@ ${T("Morphologie : ce qui est attendu", ["Attendu", "Modèles", "À revoir sur l
     ] };
 
   const vCiv = { id: "c64", borne: "Civ.", genre: "Vestibulum,", titre: "Civilisation : dieux, origines de Rome, édifices", resume: "Les dix questions de civilisation du niveau 1",
+    revisions: [["les origines de Rome (Énée, Romulus et Rémus, les Sabines)", "https://claude.ai/artifact/5JMEfcctCyFk5qiuVL9DvG"],
+                ["les Vestales", "https://claude.ai/artifact/FPEQGScmjRsQ9543YiDzqa"]],
     etapes: [
       { t: "lecon", titre: "Les dieux : noms latins, noms grecs, domaines",
         texte: `${T("Les Olympiens, avec Bacchus, Neptune et Pluton", ["Nom latin", "Nom grec", "Domaine", "Attribut"], [
